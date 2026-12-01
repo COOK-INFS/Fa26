@@ -2,8 +2,9 @@ import mysql.connector
 
 def create_conn():
     conn = mysql.connector.connect(
-        host='localhost',
-        user = 'INFS3070',
+        host='128.198.162.191',
+        #host='localhost',
+        user = 'infs3070',
         password = 'pydev',
         database = 'INFS3070'
     )

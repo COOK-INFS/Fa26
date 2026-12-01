@@ -9,6 +9,7 @@ authors = [
 requires-python = ">=3.14"
 dependencies = [
     "altair>=6.3.0",
+    "customtkinter>=6.0.0",
     "diagrams>=0.25.1",
     "ipykernel>=7.3.0",
     "jupyter>=1.1.1",
@@ -16,9 +17,11 @@ dependencies = [
     "manim>=0.22.0",
     "marimo>=0.25.1",
     "matplotlib>=3.11.2",
+    "mysql-connector-python>=26.10.0",
     "pandas>=3.0.6",
     "plotly>=7.1.0",
     "pydeck>=0.9.3",
+    "pymysql>=1.2.4",
     "seaborn>=0.13.2",
 ]
 
